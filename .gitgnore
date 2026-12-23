@@ -1,0 +1,14 @@
+# Compiled binaries
+*.exe
+*.obj
+
+# Debugging artefacts
+*.pdb
+*.ilk
+
+# Build directories
+build/
+out/
+
+# Local editor configuration
+.vscode/
