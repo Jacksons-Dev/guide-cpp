@@ -1,9 +1,10 @@
 #include <iostream>
 #include <string>
 
-void printSeparator()
+void printSeparator(int width)
 {
-    std::cout << "===================\n";
+    const std::string separator(width, '=');
+    std::cout << separator << "\n";
 }
 
 int main()
@@ -11,9 +12,9 @@ int main()
     const std::string appName = "GuIDE++";
     const std::string appVersion = "0.1.0";
 
-    printSeparator();
+    printSeparator(19);
     std::cout << appName << "\n";
     std::cout << "Version: " << appVersion << "\n";
-    printSeparator();
+    printSeparator(19);
     std::cout << "\nWelcome to " << appName << ".\n";
 }
